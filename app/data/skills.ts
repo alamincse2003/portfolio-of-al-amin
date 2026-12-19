@@ -28,7 +28,7 @@ export const skills: SkillGroup[] = [
       "FastAPI",
     ],
   },
-  { title: "Databases", items: ["MongoDB", "MySQL"] },
+  { title: "Databases", items: ["MongoDB", "MySQL", "PostgreSQL"] },
   {
     title: "Tools & Platforms",
     items: ["Git", "GitHub", "Figma", "Vercel", "Netlify", "Firebase"],
