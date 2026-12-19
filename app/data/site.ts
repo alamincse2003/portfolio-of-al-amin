@@ -6,7 +6,7 @@ export const site = {
   title: "Junior Software Engineer",
   company: "NidusLab",
   location: "Dhaka, Bangladesh",
-  availability: "Open to remote and on-site roles",
+  availability: "Building AI-powered SaaS at NidusLab",
   email: "mdalamincse2003@gmail.com",
   url: "https://portfolio-of-alamincse2003.vercel.app",
   resume: "/images/resume/Al-Amin-Resume.pdf",
