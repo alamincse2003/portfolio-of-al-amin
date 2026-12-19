@@ -9,7 +9,7 @@ export const education: EducationItem[] = [
     details: ["Evening classes, alongside full-time work"],
   },
   {
-    title: "Diploma in Computer Science & Engineering",
+    title: "Diploma in Engineering, Computer Science & Technology",
     institution: "Shariatpur Polytechnic Institute",
     start: "Sep 2019",
     end: "Dec 2023",
