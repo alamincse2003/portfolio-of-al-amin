@@ -34,7 +34,7 @@ export default function Hero() {
             >
               I work on AI-integrated SaaS products at {site.company} -
               authentication, role-based dashboards and real-time features with{" "}
-              <span className="text-fg">React, Next.js and FastAPI</span>.
+              <span className="text-fg">React, Next.js and TypeScript</span>.
             </p>
 
             <div data-reveal className="mt-9 flex flex-wrap items-center gap-3">
