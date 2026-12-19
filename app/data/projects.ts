@@ -46,15 +46,15 @@ export const featuredProjects: Project[] = [
     title: "Smart Appointment & Queue Manager",
     type: "Personal",
     summary:
-      "Full-stack booking system with real-time queue tracking and automated appointment reminders.",
+      "Full-stack appointment system with staff capacity rules, an automatic waiting queue and conflict detection.",
     image: "/images/projects/smart-appointment.webp",
     imageAlt:
       "Smart Appointment dashboard with daily queue stats and recent activity",
     role: "Solo full-stack build — frontend, API and database",
     features: [
-      "Real-time queue state synced across admin and client views",
-      "Role-based dashboards for admins and clients",
-      "Automated appointment reminders",
+      "Staff capacity validation with an automatic waiting queue for over-capacity bookings",
+      "Time-slot conflict detection that prevents double-booking",
+      "JWT authentication, dashboard stats and an activity log of key actions",
     ],
     stack: [
       "Next.js",
