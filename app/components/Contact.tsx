@@ -18,10 +18,10 @@ export default function Contact() {
             Contact
           </p>
           <h2 id="contact-title" data-reveal className="text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-            Let&apos;s work together
+            Get in touch
           </h2>
           <p data-reveal className="mx-auto mt-4 max-w-lg leading-relaxed text-muted sm:text-lg">
-            I&apos;m open to full-time roles, remote or on-site, and selected freelance projects. Email is the
+            Have a question, an idea or just want to talk tech? Email is the
             fastest way to reach me — I usually reply within 24 hours.
           </p>
 
