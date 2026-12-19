@@ -7,7 +7,6 @@ const facts = [
   { label: "Focus", value: "Frontend architecture, auth, real-time UI" },
   { label: "Core stack", value: "React · Next.js · TypeScript" },
   { label: "Location", value: site.location },
-  { label: "Availability", value: site.availability },
   { label: "Education", value: "BSc in CSE (ongoing), Uttara University" },
 ];
 
@@ -33,8 +32,8 @@ export default function About() {
             and code another engineer can pick up without asking me first.
           </p>
           <p data-reveal>
-            I&apos;m looking to keep growing on a team where I can own features
-            end to end.
+            I like owning features end to end, from the first Figma frame to
+            production.
           </p>
         </Reveal>
 
